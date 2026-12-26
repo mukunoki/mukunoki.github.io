@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>研究紹介 | 椋木 大地 (Daichi Mukunoki)</title>
+  <meta name="description" content="椋木大地（名古屋大学 情報基盤センター）の研究紹介．生成AIによるHPCコードの自動生成，低精度演算を用いた高精度計算，AIアクセラレータの活用，GPUコンピューティング，混合精度計算など．">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+      <div>
+              <span> JP <a href="research_en.html"> EN </a></span>
+        <h1>Daichi MUKUNOKI | <br>椋木 大地</h1>
+        <p>Ph.D. in Engineering, Assistant Professor, Information Technology Center, Nagoya University</p>
+        <p>博士（工学）, 名古屋大学 情報基盤センター 助教</p>
+
+    </div>
+    </header>
+
+    <nav>
+      <div>
+      <ul>
+      <li><a href="index.html#top">TOP</a></li>
+        <li><a href="index.html#profile">Profile</a></li>
+      <li><a href="index.html#bio">Biography</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="index.html#awards">Awards</a></li>
+        <li><a href="index.html#funding">Funding</a></li>
+      <li><a href="index.html#teaching">Teaching</a></li>
+      <li><a href="index.html#products">Software</a></li>
+          <li><a href="index.html#proact">Professional Activities</a></li>      
+          </ul>
+
+      </div>
+    </nav>
+
+  <main>
+    <section id="research">
+      <h2>Research / 研究</h2>
+<ul>
+  <li><a href="#ai-hpc">生成AIを用いたHPCコードの自動生成・自動最適化と研究の自動化</a></li>
+  <li><a href="#low-precision">低精度演算を利用した高精度演算の実現</a></li>
+  <li><a href="#ai-accelerator">AIアクセラレータの科学技術計算への活用</a></li>
+  <li><a href="#reproducibility">再現可能な数値計算の実現</a></li>
+  <li><a href="#distributed">大規模分散並列計算のための高性能行列積の開発</a></li>
+  <li><a href="#gpu">GPUにおける高速計算法の開発とアプリケーションのGPU対応</a></li>
+  <li><a href="#sparse">疎行列計算における混合精度・高精度計算法の開発</a></li>
+</ul>
+    </section>
+
+    <section id="ai-hpc">
+<h3>生成AIを用いたHPCコードの自動生成・自動最適化と研究の自動化</h3>
+      <p>大規模言語モデル（LLM）によるプログラムコードの自動生成技術は急速に実用化が進んでいる．しかしHPCで用いる数値計算コードには, 正しく動作することに加えて, 計算機の性能を引き出す高度な最適化が求められ, 専門家の知識と技術を必要としてきた．そこで, 生成AIをHPCのコード開発・性能最適化・研究に応用するHPC-GENIEプロジェクトを, 所属研究室を中心に進めている（<a href="https://www.rist.or.jp/rnews/72/72s4.pdf" target="_blank">解説記事</a>）．</p>
+      <p>これまでに, 役割の異なる複数のLLMエージェントが協調してスーパーコンピュータ上でコードの生成・実行・性能評価を繰り返す自動最適化システム「VibeCodeHPC」, CPU向けの最適化を一度取り除いてからGPU向けに最適化し直すコード移植手法, 実機で測定した性能を報酬とする強化学習によるLLMの性能向上などに取り組んできた．また, AIエージェントを用いたレガシーFortranアプリケーションのGPU化の評価や, HPC分野の研究過程そのものを自動化するシステム「HPC-AutoResearch」の開発も行っている．</p>
+        <div class="res_pub">
+      <h4>主要な論文</h4>
+        <ul>
+  <li>Daichi Mukunoki, Ryo Mikasa, Shun-ichiro Hayashi, Tetsuya Hoshino, Takahiro Katagiri, <a href="https://ceur-ws.org/Vol-4238/paper6.pdf" target="_blank">LLM-Based Porting of Optimized C++ to CUDA Through Deoptimization and Reoptimization</a>, <a href="https://gecoin-workshop.github.io" target="_blank">Generative Code Intelligence Workshop at IJCAI-ECAI 2026</a>, CEUR Workshop Proceedings, Vol. 4238, paper 6, pp. 1-10, Aug. 16, 2026 (preprint: <a href="https://arxiv.org/abs/2606.06063" target="_blank">arXiv:2606.06063</a>).</li>
+  <li>Takanori Kotama, Shun-ichiro Hayashi, Daichi Mukunoki, Rio Yokota, Satoshi Ohshima, Tetsuya Hoshino, Takahiro Katagiri, <a href="https://ceur-ws.org/Vol-4238/paper7.pdf" target="_blank">HPC-AutoResearch: Adapting Autonomous Research Systems for HPC through Split-Phase Execution and LLM-Based Code Generation</a>, <a href="https://gecoin-workshop.github.io" target="_blank">Generative Code Intelligence Workshop at IJCAI-ECAI 2026</a>, CEUR Workshop Proceedings, Vol. 4238, paper 7, pp. 1-10, Aug. 16, 2026 (preprint: <a href="https://www.researchgate.net/publication/403797672_HPC-AutoResearch_Adapting_Autonomous_Research_Systems_for_HPC_through_Split-Phase_Execution" target="_blank">ResearchGate</a>).</li>
+  <li>Ryo Mikasa, Shun-ichiro Hayashi, Daichi Mukunoki, Tetsuya Hoshino, Takahiro Katagiri, Improving HPC Code Generation Capability of LLMs via Online Reinforcement Learning with Real-Machine Benchmark Rewards, The 2nd International Workshop on Foundational Large Language Models Advances for HPC at ISC'26 (LLM4HPC 2026), June 26, 2026 (preprint: <a href="https://arxiv.org/abs/2602.12049" target="_blank">arXiv:2602.12049</a>).</li>
+  <li>Shun-ichiro Hayashi, Koki Morita, Daichi Mukunoki, Tetsuya Hoshino, Takahiro Katagiri, <a href="https://ieeexplore.ieee.org/document/11651926/" target="_blank">VibeCodeHPC: A Multi LLM Agent System for HPC Code Auto-Tuning</a>, Proc. 2026 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW) - The Twenty-first International Workshop on Automatic Performance Tuning (iWAPT2026), pp. 235-247, May 25-29, 2026 (preprint: <a href="https://arxiv.org/abs/2510.00031" target="_blank">arXiv:2510.00031</a>).</li>
+  <li>Tetsuya Hoshino, Shun-ichiro Hayashi, Daichi Mukunoki, Takahiro Katagiri, Toshihiro Hanawa, <a href="https://doi.org/10.1145/3784828.3785335" target="_blank">Evaluating Claude Code's Coding and Test Automation for GPU Acceleration of a Legacy Fortran Application: A GeoFEM Case Study</a>, Proc. the Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region Workshops (SCA/HPCAsiaWS '26) - The 1st International Workshop on Foundational Large Language Models Advances for HPC in Asia (LLM4HPCAsia 2026), pp. 353–360, Jan. 26-29, 2026 <span class="award">(Best Paper Award)</span>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="low-precision">
+<h3>低精度演算を利用した高精度演算の実現</h3>
+      <p>通常の科学技術計算には64-bit浮動小数点演算（FP64, いわゆる倍精度）が用いられる．しかしそれよりも低精度な演算, 例えば32-bit単精度演算（FP32）, 16-bit半精度演算（FP16, BF16）, さらに近年は8-bit（FP8）や4-bit（FP4）の演算が高速なプロセッサが存在する．例えばグラフィクス処理に特化したGPUや, AI処理に特化したプロセッサがその一例である．FP64演算を全くサポートしないプロセッサも存在する．このようなプロセッサでFP64演算を可能にする方法として, 複数の浮動小数点数を連結して多数桁を表現する多倍長精度演算法や, 行列積に対する無誤差計算法である尾崎スキームが知られている．これらの手法を応用することにより低精度演算を用いて高精度演算を高速に実行する方法・実装を開発している．</p>
+      <p>特に, AI処理向けにGPUに搭載されている低精度行列積演算器（Tensor Core）を用いて, 尾崎スキームによりFP64の行列積（DGEMM）を計算する方法・実装を開発している．FP16を用いた実装に始まり, FP8, FP4へと対象を広げてきた．また, FP64演算器を持たないプロセッサを想定し, 残るFP64演算を整数演算によるエミュレーションで置き換える方法も検討している．</p>
+       <div class="res_pub">
+      <h4>主要な論文</h4>
+      <ul>
+  <li>Shun-ichiro Hayashi, Daichi Mukunoki, Tetsuya Hoshino, Takahiro Katagiri, DGEMM with Ozaki Scheme I/II on FP4 Tensor Cores: A Base-13 E2M1 Limb Representation, <a href="https://hclh-sc.github.io" target="_blank">High-Accuracy Computing on Low-Precision Hardware (HCLH) in conjunction with SC'26</a>, Nov. 16, 2026 (preprint: <a href="https://arxiv.org/abs/2608.06812" target="_blank">arXiv:2608.06812</a>).</li>
+  <li>Daichi Mukunoki, <a href="https://doi.org/10.1145/3784828.3785017" target="_blank">DGEMM using FP64 Arithmetic Emulation and FP8 Tensor Cores with Ozaki Scheme</a>, Proc. the Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region Workshops (SCA/HPCAsiaWS '26) - ExHET'26: The Fifth International Workshop on Extreme Heterogeneity Solutions, pp. 303-311, Jan. 26, 2026 (preprint: <a href="https://arxiv.org/abs/2508.00441" target="_blank">arXiv:2508.00441</a>).</li>
+  <li>Daichi Mukunoki, Katsuhisa Ozaki, Takeshi Ogita, Toshiyuki Imamura, <a href="https://link.springer.com/chapter/10.1007/978-3-030-50743-5_12" target="_blank">DGEMM using Tensor Cores, and Its Accurate and Reproducible Versions</a>, Proc. ISC High Performance 2020, Lecture Notes in Computer Science, Vol. 12151, pp. 230-248, published online: Jun. 15, 2020.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="ai-accelerator">
+      <h3>AIアクセラレータの科学技術計算への活用</h3>
+      <p>深層学習などのAI処理向けに開発されたAIアクセラレータは, 低精度演算において極めて高い演算性能を持つ．その性能を科学技術計算に活用することを目指し, 1枚のウェハ全体を1つのプロセッサとし, 数十万個の演算コアを2次元メッシュで接続したCerebras社のCS-2・CS-3を対象とした研究を, 共同研究として行っている．</p>
+      <p>これまでに, 科学技術計算の基本演算である単精度行列積について, 性能・スケーラビリティ・電力効率の評価と性能モデルの構築を行った．また, 倍精度演算器を持たないCS-2において, 2つの単精度浮動小数点数を組み合わせて疑似的に倍精度に近い精度の演算を行うライブラリ「csDF」の開発にも取り組んでいる．</p>
+      <div class="res_pub">
+      <h4>主要な論文</h4>
+      <ul>
+  <li>Takaaki Miyajima, Ryunosuke Matsuzaki, Daichi Mukunoki, <a href="https://doi.org/10.2197/ipsjjip.34.132" target="_blank">Single-Precision Matrix Multiplication Performance on Cerebras CS-2: Evaluation and Modelling of Performance, Scalability and Energy Efficiency</a>, Journal of Information Processing, Vol. 34, pp. 132-139, 2026 (published online: Feb. 15, 2026).</li>
+  <li>村上魁, 長島令旺, 中村暁, 松崎竜之介, 吉井一友, 椋木大地, 宮島敬明, <a href="https://ipsj.ixsq.nii.ac.jp/records/2006146" target="_blank">csDF：Cerebras CS-2向け疑似倍精度浮動小数点演算ライブラリの実装</a>, 情報処理学会研究報告: ハイパフォーマンスコンピューティング, Vol. 2025-HPC-202, No. 2, pp. 1-7, 2025年12月15日.</li>
+  <li>Ryunosuke Matsuzaki, Daichi Mukunoki, Takaaki Miyajima, <a href="https://www.computer.org/csdl/proceedings-article/sc-workshops/2024/555400a727/23l2MPsdkfm" target="_blank">Performance evaluation and modelling of single-precision matrix multiplication on Cerebras CS-2</a>, Proc. SC24-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis, 14th Workshop on Irregular Applications: Architectures and Algorithms, pp. 727-731, Nov. 17-22, 2024.</li>
+      </ul>
+      </div>
+    </section>
+
+    <section id="reproducibility">
+<h3>再現可能な数値計算の実現</h3>
+      <p>有限桁の演算で実行される数値計算は丸め誤差の影響により計算順序によって計算結果が変わりうる．また特殊な命令の利用により丸め誤差の入り方が変わりうる．したがって同じアルゴリズム, 同じ問題に対しても, 実行環境や実装, コンパイルした実行ファイルが異なると, 計算結果を再現できない場合がある．この問題は計算結果の再現, 品質保証, プログラムのデバッグにおいて問題となりうる．そこで誤差の発生しない高精度演算法を利用することで, どのような計算環境においても計算結果がビットレベルで一致する計算法を開発した．</p>
+      <div class="res_pub">
+      <h4>主要な論文</h4>
+      <ul>
+        <li>Daichi Mukunoki, Katsuhisa Ozaki, Takeshi Ogita, Roman Iakymchuk, <a href="https://dl.acm.org/doi/10.1145/3432261.3432270" target="_blank">Conjugate Gradient Solvers with High Accuracy and Bit-wise Reproducibility between CPU and GPU using Ozaki scheme</a>, Proc. The International Conference on High Performance Computing in Asia-Pacific Region (HPCAsia 2021), pp. 100-109, Jan. 20, 2021 (preprint: <a href="https://hal.archives-ouvertes.fr/hal-02986873">hal-02986873</a>).</li>
+<li>Daichi Mukunoki, Takeshi Ogita, Katsuhisa Ozaki, <a href="https://link.springer.com/chapter/10.1007%2F978-3-030-43229-4_44" target="_blank">Reproducible BLAS Routines with Tunable Accuracy Using Ozaki Scheme for Many-core Architectures</a>, Proc. 13th International Conference on Parallel Processing and Applied Mathematics (PPAM 2019), Lecture Notes in Computer Science, Vol. 12043, pp. 516-527, published online: Mar. 19, 2020.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="distributed">
+<h3>大規模分散並列計算のための高性能行列積の開発</h3>
+      <p>数万プロセス規模の大規模分散並列計算では演算集中な計算であっても性能が通信律速となり, 強スケーリングでの性能スケーラビリティが悪化する．そこで通信回避型アルゴリズム（2.5次元アルゴリズム）を利用し, 既存の2次元分散方式を採用する行列積（いわゆるPDGEMM）と互換性のある行列積ルーチンを実装し, 性能モデリングに基づく性能分析を行った．スーパーコンピュータ「京」（理化学研究所）, スーパーコンピュータ「富岳」（理化学研究所）, Oakforest-PACS（東京大学）を利用した性能評価では, 既存のPDGEMMと比べて強スケーリング性能が改善することを示した．
+</p>
+            <div class="res_pub">
+      <h4>主要な論文</h4>
+      <ul>
+<li>Daichi Mukunoki, Toshiyuki Imamura, <a href="https://doi.org/10.1007/978-3-319-93713-7_85" target="_blank">Performance Analysis of 2D-compatible 2.5D-PDGEMM on Knights Landing Cluster</a>, Proc. International Conference on Computational Science (ICCS 2018), Lecture Notes in Computer Science, Vol. 10862, pp. 853-858, published online: Jun. 12, 2018.</li>
+<li>Daichi Mukunoki, Toshiyuki Imamura, <a href="https://doi.org/10.1007/978-3-319-78024-5_31" target="_blank">Implementation and Performance Analysis of 2.5D-PDGEMM on the K Computer</a>, Proc. 12th International Conference on Parallel Processing and Applied Mathematics (PPAM 2017), Lecture Notes in Computer Science, Vol. 10777, pp. 348-358, published online: Mar. 23, 2018.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gpu">
+<h3>GPUにおける高速計算法の開発とアプリケーションのGPU対応</h3>
+      <p>数万スレッドでベクトル的に計算を行うGPUのプログラムは, CPU向けのプログラムとは異なる実装・性能最適化が求められる．密行列および疎行列に対する行列ベクトル積などの基本線形代数演算に対して, 新しい高性能実装法を開発した．また性能を左右するプログラム実行スレッド数を自動的に調整する技術を開発した．</p>
+      <p>近年は, 共同研究によりアプリケーションのGPU対応にも取り組んでいる．大気モデルNICAMの雲微物理過程をKokkosへ移植して性能可搬性を評価したほか, 地震の破壊過程シミュレーションにおいて, 計算の依存関係を保ったままGPU向けに処理を分割する方法を開発した．</p>
+<div class="res_pub">
+      <h4>主要な論文</h4>
+      <ul>
+  <li>Koki Morita, Tetsuya Hoshino, Ryosuke Ando, Akihiro Ida, Daichi Mukunoki, Takahiro Katagiri, Dependency-Preserving GPU Work Decomposition for Earthquake Rupture Simulation Using the Fast Domain Partitioning Method, <a href="https://waccpd.org" target="_blank">Thirteenth Workshop on Accelerator Programming and Directives (WACCPD 2026) in conjunction with SC'26</a>, Nov. 20, 2026.</li>
+  <li>Xuanzhengbo Ren, Tetsuya Hoshino, Daichi Mukunoki, Takahiro Katagiri, <a href="https://doi.org/10.2197/ipsjjip.34.503" target="_blank">Porting NICAM Microphysics to Kokkos: A Case Study in Performance Portability for Atmospheric Models</a>, Journal of Information Processing, Vol. 34, pp. 503-513, 2026 (published online: Jun. 15, 2026).</li>
+  <li>Daichi Mukunoki, Toshiyuki Imamura, Daisuke Takahashi, <a href="https://doi.org/10.1109/MCSoC.2016.32" target="_blank">Automatic Thread-Block Size Adjustment for Memory-Bound BLAS Kernels on GPUs</a>, Proc. IEEE 10th International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC-16), pp. 377-384, Sep. 21-23, 2016.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sparse">
+<h3>疎行列計算における混合精度・高精度計算法の開発</h3>
+      <p>科学技術計算に標準的に用いられる倍精度演算（FP64）だけでなく, より低精度の演算, 例えば単精度演算（FP32）, 半精度演算（FP16）などを用いることで, より高速に計算を行う混合精度計算法が広く研究されている．主に疎行列計算向けに新しい混合精度計算法, あるいは計算法に依存しない自動混合精度化手法の研究を行っている．</p>
+      <p>また疎行列反復解法において, 通常は倍精度演算を用いる計算においてあえて高精度な演算（4倍精度など）を用いることで, 疎行列反復解法の収束性を改善し, 高速に計算できる手法を開発した．近年は, 多倍長精度演算の手順を簡略化したQuasi Multi-Word演算を用いて, 倍精度を超える高精度演算（6倍精度など）をより低いコストで反復解法に利用する方法を研究している．</p>
+<div class="res_pub">
+      <h4>主要な論文</h4>
+      <ul>
+  <li>Daichi Mukunoki, Katsuhisa Ozaki, <a href="https://doi.org/10.1109/MCSoC67473.2025.00016" target="_blank">Sparse Iterative Solvers Using High-Precision Arithmetic with Quasi Multi-Word Algorithms</a>, Proc. 2025 IEEE 18th International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC 2025), pp. 33-40, Dec. 15-18, 2025 (preprint: <a href="https://arxiv.org/abs/2510.13536" target="_blank">arXiv:2510.13536</a>).</li>
+  <li>Stef Graillat, Fabienne Jézéquel, Théo Mary, Roméo Molina, Daichi Mukunoki, <a href="https://doi.org/10.1007/978-3-031-69583-4_2" target="_blank">Reduced-Precision and Reduced-Exponent Formats for Accelerating Adaptive Precision Sparse Matrix–Vector Product</a>, Proc. 30th International European Conference on Parallel and Distributed Computing (Euro-Par 2024), Lecture Notes in Computer Science, Vol. 14803, pp. 17-30, published online: Aug. 26, 2024.</li>
+  <li>Kensuke Aihara, Katsuhisa Ozaki, Daichi Mukunoki, <a href="https://doi.org/10.1007/s13160-024-00644-8" target="_blank">Mixed-precision conjugate gradient algorithm using the groupwise update strategy</a>, Japan Journal of Industrial and Applied Mathematics, Vol. 41, No. 2, pp. 837-855, 2024 (published online: Feb. 6, 2024).</li>
+  <li>Daichi Mukunoki, Masatoshi Kawai, Toshiyuki Imamura, <a href="https://doi.ieeecomputersociety.org/10.1109/MCSoC60832.2023.00094" target="_blank">Sparse Matrix-Vector Multiplication with Reduced-Precision Memory Accessor</a>, Proc. 2023 IEEE 16th International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC 2023), pp. 608-615, Dec. 18-21, 2023 <span class="award">(Best Paper Award)</span>.</li>
+  <li>Daichi Mukunoki, Daisuke Takahashi, <a href="https://doi.org/10.1007/978-3-642-55224-3_59" target="_blank">Using Quadruple Precision Arithmetic to Accelerate Krylov Subspace Methods on GPUs</a>, Proc. 10th International Conference on Parallel Processing and Applied Mathematics (PPAM 2013), Part I, Workshop on Numerical Algorithms on Hybrid Architectures, Lecture Notes in Computer Science, Vol. 8384, pp. 632-642, published online: May 6, 2014.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Daichi Mukunoki</p>
+  </footer>
+
+</body>
+</html>
+
