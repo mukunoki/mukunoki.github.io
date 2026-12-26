@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Daichi Mukunoki</title>
-  <meta name="description" content="Research by Daichi Mukunoki (Information Technology Center, Nagoya University): generative AI for HPC code generation, high-precision computation on low-precision hardware, AI accelerators, GPU computing, and mixed-precision computing.">
+  <meta name="description" content="Research by Daichi Mukunoki (Information Technology Center, Nagoya University): generative AI for HPC code generation, high-precision computation on low-precision hardware, GPU computing, and mixed-precision computing.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -43,7 +43,6 @@
 <ul>
   <li><a href="#ai-hpc">Automatic generation and optimization of HPC codes and research automation using generative AI</a></li>
   <li><a href="#low-precision">High-precision computation using low-precision arithmetic</a></li>
-  <li><a href="#ai-accelerator">Use of AI accelerators for scientific computing</a></li>
   <li><a href="#reproducibility">Reproducible computation</a></li>
   <li><a href="#distributed">Development of a highly scalable matrix multiplication routine for large-scale distributed parallel systems</a></li>
   <li><a href="#gpu">High-performance computation methods and application porting for GPUs</a></li>
@@ -78,20 +77,6 @@
   <li>Daichi Mukunoki, <a href="https://doi.org/10.1145/3784828.3785017" target="_blank">DGEMM using FP64 Arithmetic Emulation and FP8 Tensor Cores with Ozaki Scheme</a>, Proc. the Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region Workshops (SCA/HPCAsiaWS '26) - ExHET'26: The Fifth International Workshop on Extreme Heterogeneity Solutions, pp. 303-311, Jan. 26, 2026 (preprint: <a href="https://arxiv.org/abs/2508.00441" target="_blank">arXiv:2508.00441</a>).</li>
   <li>Daichi Mukunoki, Katsuhisa Ozaki, Takeshi Ogita, Toshiyuki Imamura, <a href="https://link.springer.com/chapter/10.1007/978-3-030-50743-5_12" target="_blank">DGEMM using Tensor Cores, and Its Accurate and Reproducible Versions</a>, Proc. ISC High Performance 2020, Lecture Notes in Computer Science, Vol. 12151, pp. 230-248, published online: Jun. 15, 2020.</li>
         </ul>
-      </div>
-    </section>
-
-    <section id="ai-accelerator">
-      <h3>Use of AI accelerators for scientific computing</h3>
-      <p>AI accelerators, developed for AI processing such as deep learning, offer extremely high performance in low-precision arithmetic. Aiming to use this performance for scientific computing, we are conducting collaborative research on the Cerebras CS-2 and CS-3, in which an entire wafer serves as a single processor with hundreds of thousands of processing elements connected in a two-dimensional mesh.</p>
-      <p>So far, we have evaluated the performance, scalability, and energy efficiency of single-precision matrix multiplication, a fundamental operation in scientific computing, and built a performance model. We are also working on csDF, a library for the CS-2, which has no double-precision units, that combines two single-precision floating-point numbers to provide arithmetic with close to double precision.</p>
-      <div class="res_pub">
-      <h4>Related publications</h4>
-      <ul>
-  <li>Takaaki Miyajima, Ryunosuke Matsuzaki, Daichi Mukunoki, <a href="https://doi.org/10.2197/ipsjjip.34.132" target="_blank">Single-Precision Matrix Multiplication Performance on Cerebras CS-2: Evaluation and Modelling of Performance, Scalability and Energy Efficiency</a>, Journal of Information Processing, Vol. 34, pp. 132-139, 2026 (published online: Feb. 15, 2026).</li>
-  <li>村上魁, 長島令旺, 中村暁, 松崎竜之介, 吉井一友, 椋木大地, 宮島敬明, <a href="https://ipsj.ixsq.nii.ac.jp/records/2006146" target="_blank">csDF：Cerebras CS-2向け疑似倍精度浮動小数点演算ライブラリの実装</a>, 情報処理学会研究報告: ハイパフォーマンスコンピューティング, Vol. 2025-HPC-202, No. 2, pp. 1-7, 2025年12月15日.</li>
-  <li>Ryunosuke Matsuzaki, Daichi Mukunoki, Takaaki Miyajima, <a href="https://www.computer.org/csdl/proceedings-article/sc-workshops/2024/555400a727/23l2MPsdkfm" target="_blank">Performance evaluation and modelling of single-precision matrix multiplication on Cerebras CS-2</a>, Proc. SC24-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis, 14th Workshop on Irregular Applications: Architectures and Algorithms, pp. 727-731, Nov. 17-22, 2024.</li>
-      </ul>
       </div>
     </section>
 

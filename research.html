@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>研究紹介 | 椋木 大地 (Daichi Mukunoki)</title>
-  <meta name="description" content="椋木大地（名古屋大学 情報基盤センター）の研究紹介．生成AIによるHPCコードの自動生成，低精度演算を用いた高精度計算，AIアクセラレータの活用，GPUコンピューティング，混合精度計算など．">
+  <meta name="description" content="椋木大地（名古屋大学 情報基盤センター）の研究紹介．生成AIによるHPCコードの自動生成，低精度演算を用いた高精度計算，GPUコンピューティング，混合精度計算など．">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -42,7 +42,6 @@
 <ul>
   <li><a href="#ai-hpc">生成AIを用いたHPCコードの自動生成・自動最適化と研究の自動化</a></li>
   <li><a href="#low-precision">低精度演算を利用した高精度演算の実現</a></li>
-  <li><a href="#ai-accelerator">AIアクセラレータの科学技術計算への活用</a></li>
   <li><a href="#reproducibility">再現可能な数値計算の実現</a></li>
   <li><a href="#distributed">大規模分散並列計算のための高性能行列積の開発</a></li>
   <li><a href="#gpu">GPUにおける高速計算法の開発とアプリケーションのGPU対応</a></li>
@@ -77,20 +76,6 @@
   <li>Daichi Mukunoki, <a href="https://doi.org/10.1145/3784828.3785017" target="_blank">DGEMM using FP64 Arithmetic Emulation and FP8 Tensor Cores with Ozaki Scheme</a>, Proc. the Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region Workshops (SCA/HPCAsiaWS '26) - ExHET'26: The Fifth International Workshop on Extreme Heterogeneity Solutions, pp. 303-311, Jan. 26, 2026 (preprint: <a href="https://arxiv.org/abs/2508.00441" target="_blank">arXiv:2508.00441</a>).</li>
   <li>Daichi Mukunoki, Katsuhisa Ozaki, Takeshi Ogita, Toshiyuki Imamura, <a href="https://link.springer.com/chapter/10.1007/978-3-030-50743-5_12" target="_blank">DGEMM using Tensor Cores, and Its Accurate and Reproducible Versions</a>, Proc. ISC High Performance 2020, Lecture Notes in Computer Science, Vol. 12151, pp. 230-248, published online: Jun. 15, 2020.</li>
         </ul>
-      </div>
-    </section>
-
-    <section id="ai-accelerator">
-      <h3>AIアクセラレータの科学技術計算への活用</h3>
-      <p>深層学習などのAI処理向けに開発されたAIアクセラレータは, 低精度演算において極めて高い演算性能を持つ．その性能を科学技術計算に活用することを目指し, 1枚のウェハ全体を1つのプロセッサとし, 数十万個の演算コアを2次元メッシュで接続したCerebras社のCS-2・CS-3を対象とした研究を, 共同研究として行っている．</p>
-      <p>これまでに, 科学技術計算の基本演算である単精度行列積について, 性能・スケーラビリティ・電力効率の評価と性能モデルの構築を行った．また, 倍精度演算器を持たないCS-2において, 2つの単精度浮動小数点数を組み合わせて疑似的に倍精度に近い精度の演算を行うライブラリ「csDF」の開発にも取り組んでいる．</p>
-      <div class="res_pub">
-      <h4>主要な論文</h4>
-      <ul>
-  <li>Takaaki Miyajima, Ryunosuke Matsuzaki, Daichi Mukunoki, <a href="https://doi.org/10.2197/ipsjjip.34.132" target="_blank">Single-Precision Matrix Multiplication Performance on Cerebras CS-2: Evaluation and Modelling of Performance, Scalability and Energy Efficiency</a>, Journal of Information Processing, Vol. 34, pp. 132-139, 2026 (published online: Feb. 15, 2026).</li>
-  <li>村上魁, 長島令旺, 中村暁, 松崎竜之介, 吉井一友, 椋木大地, 宮島敬明, <a href="https://ipsj.ixsq.nii.ac.jp/records/2006146" target="_blank">csDF：Cerebras CS-2向け疑似倍精度浮動小数点演算ライブラリの実装</a>, 情報処理学会研究報告: ハイパフォーマンスコンピューティング, Vol. 2025-HPC-202, No. 2, pp. 1-7, 2025年12月15日.</li>
-  <li>Ryunosuke Matsuzaki, Daichi Mukunoki, Takaaki Miyajima, <a href="https://www.computer.org/csdl/proceedings-article/sc-workshops/2024/555400a727/23l2MPsdkfm" target="_blank">Performance evaluation and modelling of single-precision matrix multiplication on Cerebras CS-2</a>, Proc. SC24-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis, 14th Workshop on Irregular Applications: Architectures and Algorithms, pp. 727-731, Nov. 17-22, 2024.</li>
-      </ul>
       </div>
     </section>
 
